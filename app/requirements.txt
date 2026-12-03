@@ -11,6 +11,6 @@ jupyter==1.1.1
 nbconvert==7.16.6
 ipykernel==6.29.5
 # Dashboard (bonus) and live DHIS2 extraction
-streamlit==1.45.1
+streamlit>=1.35,<2
 plotly==6.0.1
 requests==2.32.3
