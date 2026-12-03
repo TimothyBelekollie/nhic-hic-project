@@ -1,0 +1,209 @@
+district,indicator,period,value,flag_reason
+Bo,anc4,202503,1873.0,"unusually high for this district (modified z = 7.8; usual level ~1,031)"
+Bo,anc4,202604,1873.0,"unusually high for this district (modified z = 7.8; usual level ~1,031)"
+Bo,malaria_deaths_u5,202608,316.0,unusually high for this district (modified z = 8.6; usual level ~34)
+Bo,measles,202508,925.0,unusually high for this district (modified z = 5.6; usual level ~400)
+Bo,measles,202509,875.0,unusually high for this district (modified z = 5.1; usual level ~400)
+Bo,measles,202510,1072.0,unusually high for this district (modified z = 7.2; usual level ~400)
+Bo,measles,202511,1101.0,unusually high for this district (modified z = 7.5; usual level ~400)
+Bo,measles,202608,925.0,unusually high for this district (modified z = 5.6; usual level ~400)
+Bo,measles,202609,910.0,unusually high for this district (modified z = 5.5; usual level ~400)
+Bo,penta1,202508,1014.0,unusually high for this district (modified z = 7.4; usual level ~521)
+Bo,penta1,202510,1162.0,unusually high for this district (modified z = 9.6; usual level ~521)
+Bo,penta1,202511,1136.0,unusually high for this district (modified z = 9.2; usual level ~521)
+Bo,penta1,202608,1037.0,unusually high for this district (modified z = 7.7; usual level ~521)
+Bo,penta3,202508,912.0,unusually high for this district (modified z = 6.9; usual level ~418)
+Bo,penta3,202510,1138.0,unusually high for this district (modified z = 10.1; usual level ~418)
+Bo,penta3,202511,1018.0,unusually high for this district (modified z = 8.4; usual level ~418)
+Bo,penta3,202602,725.0,unusually high for this district (modified z = 4.3; usual level ~418)
+Bo,penta3,202608,912.0,unusually high for this district (modified z = 6.9; usual level ~418)
+Bombali,anc4,202602,839.0,unusually high for this district (modified z = 3.7; usual level ~516)
+Bombali,malaria_referrals,202503,24.0,unusually high for this district (modified z = 7.1; usual level ~3)
+Bombali,malaria_referrals,202507,28.0,unusually high for this district (modified z = 8.4; usual level ~3)
+Bombali,malaria_referrals,202604,24.0,unusually high for this district (modified z = 7.1; usual level ~3)
+Bombali,malaria_referrals,202607,28.0,unusually high for this district (modified z = 8.4; usual level ~3)
+Kailahun,anc4,202501,439.0,unusually low for this district (modified z = -4.4; usual level ~719)
+Kailahun,anc4,202502,457.0,unusually low for this district (modified z = -4.1; usual level ~719)
+Kailahun,anc4,202601,439.0,unusually low for this district (modified z = -4.4; usual level ~719)
+Kailahun,anc4,202602,457.0,unusually low for this district (modified z = -4.1; usual level ~719)
+Kailahun,bcg,202512,198.0,unusually low for this district (modified z = -4.0; usual level ~412)
+Kailahun,malaria_referrals,202509,81.0,unusually high for this district (modified z = 3.7; usual level ~15)
+Kailahun,malaria_referrals,202609,81.0,unusually high for this district (modified z = 3.7; usual level ~15)
+Kambia,malaria_referrals,202506,59.0,unusually high for this district (modified z = 38.4; usual level ~2)
+Kambia,malaria_referrals,202606,59.0,unusually high for this district (modified z = 38.4; usual level ~2)
+Kenema,anc1,202505,3013.0,"unusually high for this district (modified z = 7.9; usual level ~1,982)"
+Kenema,anc1,202605,3013.0,"unusually high for this district (modified z = 7.9; usual level ~1,982)"
+Kenema,anc4,202501,825.0,"unusually low for this district (modified z = -4.3; usual level ~1,212)"
+Kenema,anc4,202601,825.0,"unusually low for this district (modified z = -4.3; usual level ~1,212)"
+Kenema,penta1,202512,443.0,unusually low for this district (modified z = -3.6; usual level ~598)
+Kono,anc4,202501,60.0,unusually low for this district (modified z = -6.8; usual level ~252)
+Kono,anc4,202509,760.0,unusually high for this district (modified z = 18.0; usual level ~252)
+Kono,anc4,202601,60.0,unusually low for this district (modified z = -6.8; usual level ~252)
+Kono,anc4,202609,760.0,unusually high for this district (modified z = 18.0; usual level ~252)
+Moyamba,bcg,202506,454.0,unusually high for this district (modified z = 3.7; usual level ~383)
+Moyamba,bcg,202606,454.0,unusually high for this district (modified z = 3.7; usual level ~383)
+Moyamba,penta1,202511,486.0,unusually high for this district (modified z = 3.6; usual level ~390)
+Port Loko,anc1,202505,3345.0,"unusually high for this district (modified z = 3.9; usual level ~2,016)"
+Port Loko,anc1,202605,3345.0,"unusually high for this district (modified z = 3.9; usual level ~2,016)"
+Port Loko,bcg,202510,760.0,unusually high for this district (modified z = 4.3; usual level ~400)
+Port Loko,live_births,202506,1581.0,"unusually high for this district (modified z = 4.1; usual level ~1,277)"
+Port Loko,live_births,202606,1581.0,"unusually high for this district (modified z = 4.1; usual level ~1,277)"
+Pujehun,anc4,202510,4.0,unusually low for this district (modified z = -5.5; usual level ~446)
+Pujehun,anc4,202611,4.0,unusually low for this district (modified z = -5.5; usual level ~446)
+Pujehun,live_births,202510,3.0,unusually low for this district (modified z = -7.4; usual level ~714)
+Pujehun,live_births,202511,5.0,unusually low for this district (modified z = -7.4; usual level ~714)
+Pujehun,live_births,202512,4.0,unusually low for this district (modified z = -7.4; usual level ~714)
+Pujehun,live_births,202610,5.0,unusually low for this district (modified z = -7.4; usual level ~714)
+Pujehun,live_births,202611,3.0,unusually low for this district (modified z = -7.4; usual level ~714)
+Pujehun,live_births,202612,4.0,unusually low for this district (modified z = -7.4; usual level ~714)
+Pujehun,malaria_referrals,202509,79.0,unusually high for this district (modified z = 4.1; usual level ~18)
+Pujehun,malaria_referrals,202609,79.0,unusually high for this district (modified z = 4.1; usual level ~18)
+Tonkolili,live_births,202505,1114.0,unusually high for this district (modified z = 4.8; usual level ~818)
+Tonkolili,live_births,202605,1114.0,unusually high for this district (modified z = 4.8; usual level ~818)
+Tonkolili,penta1,202506,345.0,unusually high for this district (modified z = 6.9; usual level ~243)
+Tonkolili,penta1,202508,337.0,unusually high for this district (modified z = 6.3; usual level ~243)
+Tonkolili,penta1,202606,345.0,unusually high for this district (modified z = 6.9; usual level ~243)
+Tonkolili,penta1,202608,337.0,unusually high for this district (modified z = 6.3; usual level ~243)
+Western Area,anc1,202505,6836.0,"unusually high for this district (modified z = 4.1; usual level ~4,038)"
+Western Area,anc1,202605,6836.0,"unusually high for this district (modified z = 4.1; usual level ~4,038)"
+Western Area,measles,202511,2723.0,"unusually high for this district (modified z = 3.7; usual level ~2,033)"
+Western Area,penta1,202503,1880.0,"unusually low for this district (modified z = -3.8; usual level ~2,391)"
+Western Area,penta1,202604,1880.0,"unusually low for this district (modified z = -3.8; usual level ~2,391)"
+Kono,anc4,202501,60.0,implausibly low: 24% of the district's usual level (~252); likely a partial/placeholder report - verify with the district
+Kono,anc4,202601,60.0,implausibly low: 24% of the district's usual level (~252); likely a partial/placeholder report - verify with the district
+Kono,bcg,202501,54.0,implausibly low: 17% of the district's usual level (~310); likely a partial/placeholder report - verify with the district
+Kono,bcg,202601,54.0,implausibly low: 17% of the district's usual level (~310); likely a partial/placeholder report - verify with the district
+Kono,malaria_new_cases,202501,408.0,"implausibly low: 11% of the district's usual level (~3,602); likely a partial/placeholder report - verify with the district"
+Kono,malaria_new_cases,202601,408.0,"implausibly low: 11% of the district's usual level (~3,602); likely a partial/placeholder report - verify with the district"
+Pujehun,anc1,202510,7.0,"implausibly low: 1% of the district's usual level (~1,050); likely a partial/placeholder report - verify with the district"
+Pujehun,anc1,202511,8.0,"implausibly low: 1% of the district's usual level (~1,050); likely a partial/placeholder report - verify with the district"
+Pujehun,anc1,202512,6.0,"implausibly low: 1% of the district's usual level (~1,050); likely a partial/placeholder report - verify with the district"
+Pujehun,anc1,202610,8.0,"implausibly low: 1% of the district's usual level (~1,050); likely a partial/placeholder report - verify with the district"
+Pujehun,anc1,202611,7.0,"implausibly low: 1% of the district's usual level (~1,050); likely a partial/placeholder report - verify with the district"
+Pujehun,anc1,202612,6.0,"implausibly low: 1% of the district's usual level (~1,050); likely a partial/placeholder report - verify with the district"
+Pujehun,anc4,202510,4.0,implausibly low: 1% of the district's usual level (~446); likely a partial/placeholder report - verify with the district
+Pujehun,anc4,202611,4.0,implausibly low: 1% of the district's usual level (~446); likely a partial/placeholder report - verify with the district
+Pujehun,live_births,202510,3.0,implausibly low: 0% of the district's usual level (~714); likely a partial/placeholder report - verify with the district
+Pujehun,live_births,202511,5.0,implausibly low: 1% of the district's usual level (~714); likely a partial/placeholder report - verify with the district
+Pujehun,live_births,202512,4.0,implausibly low: 1% of the district's usual level (~714); likely a partial/placeholder report - verify with the district
+Pujehun,live_births,202610,5.0,implausibly low: 1% of the district's usual level (~714); likely a partial/placeholder report - verify with the district
+Pujehun,live_births,202611,3.0,implausibly low: 0% of the district's usual level (~714); likely a partial/placeholder report - verify with the district
+Pujehun,live_births,202612,4.0,implausibly low: 1% of the district's usual level (~714); likely a partial/placeholder report - verify with the district
+Pujehun,malaria_new_cases,202510,120.0,"implausibly low: 2% of the district's usual level (~5,454); likely a partial/placeholder report - verify with the district"
+Pujehun,malaria_new_cases,202511,80.0,"implausibly low: 1% of the district's usual level (~5,454); likely a partial/placeholder report - verify with the district"
+Pujehun,malaria_new_cases,202512,108.0,"implausibly low: 2% of the district's usual level (~5,454); likely a partial/placeholder report - verify with the district"
+Pujehun,malaria_new_cases,202610,80.0,"implausibly low: 1% of the district's usual level (~5,454); likely a partial/placeholder report - verify with the district"
+Pujehun,malaria_new_cases,202611,120.0,"implausibly low: 2% of the district's usual level (~5,454); likely a partial/placeholder report - verify with the district"
+Pujehun,malaria_new_cases,202612,108.0,"implausibly low: 2% of the district's usual level (~5,454); likely a partial/placeholder report - verify with the district"
+Bo,penta3,202602,725.0,more Penta3 than Penta1 doses (725 vs 536): drop-out cannot be negative
+Kailahun,penta3,202511,416.0,more Penta3 than Penta1 doses (416 vs 378): drop-out cannot be negative
+Bombali,all_core_indicators,202601,9.0,all 9 reported values identical to 202501: likely copied/duplicated entry (value column = number of identical indicators)
+Bombali,all_core_indicators,202603,8.0,all 8 reported values identical to 202504: likely copied/duplicated entry (value column = number of identical indicators)
+Bombali,all_core_indicators,202604,9.0,all 9 reported values identical to 202503: likely copied/duplicated entry (value column = number of identical indicators)
+Bombali,all_core_indicators,202605,9.0,all 9 reported values identical to 202505: likely copied/duplicated entry (value column = number of identical indicators)
+Bombali,all_core_indicators,202606,9.0,all 9 reported values identical to 202506: likely copied/duplicated entry (value column = number of identical indicators)
+Bombali,all_core_indicators,202607,9.0,all 9 reported values identical to 202507: likely copied/duplicated entry (value column = number of identical indicators)
+Bombali,all_core_indicators,202608,8.0,all 8 reported values identical to 202508: likely copied/duplicated entry (value column = number of identical indicators)
+Bombali,all_core_indicators,202609,9.0,all 9 reported values identical to 202509: likely copied/duplicated entry (value column = number of identical indicators)
+Bonthe,all_core_indicators,202601,9.0,all 9 reported values identical to 202501: likely copied/duplicated entry (value column = number of identical indicators)
+Bonthe,all_core_indicators,202602,9.0,all 9 reported values identical to 202502: likely copied/duplicated entry (value column = number of identical indicators)
+Bonthe,all_core_indicators,202603,8.0,all 8 reported values identical to 202504: likely copied/duplicated entry (value column = number of identical indicators)
+Bonthe,all_core_indicators,202604,9.0,all 9 reported values identical to 202503: likely copied/duplicated entry (value column = number of identical indicators)
+Bonthe,all_core_indicators,202605,9.0,all 9 reported values identical to 202505: likely copied/duplicated entry (value column = number of identical indicators)
+Bonthe,all_core_indicators,202606,9.0,all 9 reported values identical to 202506: likely copied/duplicated entry (value column = number of identical indicators)
+Bonthe,all_core_indicators,202607,9.0,all 9 reported values identical to 202507: likely copied/duplicated entry (value column = number of identical indicators)
+Bonthe,all_core_indicators,202608,9.0,all 9 reported values identical to 202508: likely copied/duplicated entry (value column = number of identical indicators)
+Bonthe,all_core_indicators,202609,9.0,all 9 reported values identical to 202509: likely copied/duplicated entry (value column = number of identical indicators)
+Kailahun,all_core_indicators,202601,9.0,all 9 reported values identical to 202501: likely copied/duplicated entry (value column = number of identical indicators)
+Kailahun,all_core_indicators,202602,9.0,all 9 reported values identical to 202502: likely copied/duplicated entry (value column = number of identical indicators)
+Kailahun,all_core_indicators,202603,8.0,all 8 reported values identical to 202504: likely copied/duplicated entry (value column = number of identical indicators)
+Kailahun,all_core_indicators,202604,9.0,all 9 reported values identical to 202503: likely copied/duplicated entry (value column = number of identical indicators)
+Kailahun,all_core_indicators,202605,9.0,all 9 reported values identical to 202505: likely copied/duplicated entry (value column = number of identical indicators)
+Kailahun,all_core_indicators,202606,9.0,all 9 reported values identical to 202506: likely copied/duplicated entry (value column = number of identical indicators)
+Kailahun,all_core_indicators,202607,9.0,all 9 reported values identical to 202507: likely copied/duplicated entry (value column = number of identical indicators)
+Kailahun,all_core_indicators,202608,9.0,all 9 reported values identical to 202508: likely copied/duplicated entry (value column = number of identical indicators)
+Kailahun,all_core_indicators,202609,9.0,all 9 reported values identical to 202509: likely copied/duplicated entry (value column = number of identical indicators)
+Kambia,all_core_indicators,202601,8.0,all 8 reported values identical to 202501: likely copied/duplicated entry (value column = number of identical indicators)
+Kambia,all_core_indicators,202602,9.0,all 9 reported values identical to 202502: likely copied/duplicated entry (value column = number of identical indicators)
+Kambia,all_core_indicators,202603,9.0,all 9 reported values identical to 202504: likely copied/duplicated entry (value column = number of identical indicators)
+Kambia,all_core_indicators,202604,9.0,all 9 reported values identical to 202503: likely copied/duplicated entry (value column = number of identical indicators)
+Kambia,all_core_indicators,202605,9.0,all 9 reported values identical to 202505: likely copied/duplicated entry (value column = number of identical indicators)
+Kambia,all_core_indicators,202606,9.0,all 9 reported values identical to 202506: likely copied/duplicated entry (value column = number of identical indicators)
+Kambia,all_core_indicators,202607,8.0,all 8 reported values identical to 202507: likely copied/duplicated entry (value column = number of identical indicators)
+Kambia,all_core_indicators,202608,9.0,all 9 reported values identical to 202508: likely copied/duplicated entry (value column = number of identical indicators)
+Kambia,all_core_indicators,202609,9.0,all 9 reported values identical to 202509: likely copied/duplicated entry (value column = number of identical indicators)
+Kenema,all_core_indicators,202601,9.0,all 9 reported values identical to 202501: likely copied/duplicated entry (value column = number of identical indicators)
+Kenema,all_core_indicators,202602,9.0,all 9 reported values identical to 202502: likely copied/duplicated entry (value column = number of identical indicators)
+Kenema,all_core_indicators,202603,9.0,all 9 reported values identical to 202504: likely copied/duplicated entry (value column = number of identical indicators)
+Kenema,all_core_indicators,202604,9.0,all 9 reported values identical to 202503: likely copied/duplicated entry (value column = number of identical indicators)
+Kenema,all_core_indicators,202605,9.0,all 9 reported values identical to 202505: likely copied/duplicated entry (value column = number of identical indicators)
+Kenema,all_core_indicators,202606,9.0,all 9 reported values identical to 202506: likely copied/duplicated entry (value column = number of identical indicators)
+Kenema,all_core_indicators,202607,9.0,all 9 reported values identical to 202507: likely copied/duplicated entry (value column = number of identical indicators)
+Kenema,all_core_indicators,202608,9.0,all 9 reported values identical to 202508: likely copied/duplicated entry (value column = number of identical indicators)
+Kenema,all_core_indicators,202609,9.0,all 9 reported values identical to 202509: likely copied/duplicated entry (value column = number of identical indicators)
+Koinadugu,all_core_indicators,202601,9.0,all 9 reported values identical to 202501: likely copied/duplicated entry (value column = number of identical indicators)
+Koinadugu,all_core_indicators,202602,9.0,all 9 reported values identical to 202502: likely copied/duplicated entry (value column = number of identical indicators)
+Koinadugu,all_core_indicators,202603,9.0,all 9 reported values identical to 202504: likely copied/duplicated entry (value column = number of identical indicators)
+Koinadugu,all_core_indicators,202604,9.0,all 9 reported values identical to 202503: likely copied/duplicated entry (value column = number of identical indicators)
+Koinadugu,all_core_indicators,202605,9.0,all 9 reported values identical to 202505: likely copied/duplicated entry (value column = number of identical indicators)
+Koinadugu,all_core_indicators,202606,9.0,all 9 reported values identical to 202506: likely copied/duplicated entry (value column = number of identical indicators)
+Koinadugu,all_core_indicators,202607,8.0,all 8 reported values identical to 202507: likely copied/duplicated entry (value column = number of identical indicators)
+Koinadugu,all_core_indicators,202608,9.0,all 9 reported values identical to 202508: likely copied/duplicated entry (value column = number of identical indicators)
+Koinadugu,all_core_indicators,202609,9.0,all 9 reported values identical to 202509: likely copied/duplicated entry (value column = number of identical indicators)
+Kono,all_core_indicators,202601,8.0,all 8 reported values identical to 202501: likely copied/duplicated entry (value column = number of identical indicators)
+Kono,all_core_indicators,202602,9.0,all 9 reported values identical to 202502: likely copied/duplicated entry (value column = number of identical indicators)
+Kono,all_core_indicators,202603,9.0,all 9 reported values identical to 202504: likely copied/duplicated entry (value column = number of identical indicators)
+Kono,all_core_indicators,202604,9.0,all 9 reported values identical to 202503: likely copied/duplicated entry (value column = number of identical indicators)
+Kono,all_core_indicators,202605,9.0,all 9 reported values identical to 202505: likely copied/duplicated entry (value column = number of identical indicators)
+Kono,all_core_indicators,202606,9.0,all 9 reported values identical to 202506: likely copied/duplicated entry (value column = number of identical indicators)
+Kono,all_core_indicators,202607,9.0,all 9 reported values identical to 202507: likely copied/duplicated entry (value column = number of identical indicators)
+Kono,all_core_indicators,202608,9.0,all 9 reported values identical to 202508: likely copied/duplicated entry (value column = number of identical indicators)
+Kono,all_core_indicators,202609,8.0,all 8 reported values identical to 202509: likely copied/duplicated entry (value column = number of identical indicators)
+Moyamba,all_core_indicators,202601,9.0,all 9 reported values identical to 202501: likely copied/duplicated entry (value column = number of identical indicators)
+Moyamba,all_core_indicators,202602,9.0,all 9 reported values identical to 202502: likely copied/duplicated entry (value column = number of identical indicators)
+Moyamba,all_core_indicators,202603,9.0,all 9 reported values identical to 202504: likely copied/duplicated entry (value column = number of identical indicators)
+Moyamba,all_core_indicators,202604,9.0,all 9 reported values identical to 202503: likely copied/duplicated entry (value column = number of identical indicators)
+Moyamba,all_core_indicators,202605,9.0,all 9 reported values identical to 202505: likely copied/duplicated entry (value column = number of identical indicators)
+Moyamba,all_core_indicators,202606,9.0,all 9 reported values identical to 202506: likely copied/duplicated entry (value column = number of identical indicators)
+Moyamba,all_core_indicators,202607,9.0,all 9 reported values identical to 202507: likely copied/duplicated entry (value column = number of identical indicators)
+Moyamba,all_core_indicators,202608,9.0,all 9 reported values identical to 202508: likely copied/duplicated entry (value column = number of identical indicators)
+Moyamba,all_core_indicators,202609,9.0,all 9 reported values identical to 202509: likely copied/duplicated entry (value column = number of identical indicators)
+Port Loko,all_core_indicators,202601,9.0,all 9 reported values identical to 202501: likely copied/duplicated entry (value column = number of identical indicators)
+Port Loko,all_core_indicators,202602,9.0,all 9 reported values identical to 202502: likely copied/duplicated entry (value column = number of identical indicators)
+Port Loko,all_core_indicators,202603,9.0,all 9 reported values identical to 202504: likely copied/duplicated entry (value column = number of identical indicators)
+Port Loko,all_core_indicators,202604,9.0,all 9 reported values identical to 202503: likely copied/duplicated entry (value column = number of identical indicators)
+Port Loko,all_core_indicators,202605,9.0,all 9 reported values identical to 202505: likely copied/duplicated entry (value column = number of identical indicators)
+Port Loko,all_core_indicators,202606,9.0,all 9 reported values identical to 202506: likely copied/duplicated entry (value column = number of identical indicators)
+Port Loko,all_core_indicators,202607,9.0,all 9 reported values identical to 202507: likely copied/duplicated entry (value column = number of identical indicators)
+Port Loko,all_core_indicators,202608,9.0,all 9 reported values identical to 202508: likely copied/duplicated entry (value column = number of identical indicators)
+Port Loko,all_core_indicators,202609,9.0,all 9 reported values identical to 202509: likely copied/duplicated entry (value column = number of identical indicators)
+Pujehun,all_core_indicators,202601,9.0,all 9 reported values identical to 202501: likely copied/duplicated entry (value column = number of identical indicators)
+Pujehun,all_core_indicators,202602,9.0,all 9 reported values identical to 202502: likely copied/duplicated entry (value column = number of identical indicators)
+Pujehun,all_core_indicators,202603,9.0,all 9 reported values identical to 202504: likely copied/duplicated entry (value column = number of identical indicators)
+Pujehun,all_core_indicators,202604,9.0,all 9 reported values identical to 202503: likely copied/duplicated entry (value column = number of identical indicators)
+Pujehun,all_core_indicators,202605,9.0,all 9 reported values identical to 202505: likely copied/duplicated entry (value column = number of identical indicators)
+Pujehun,all_core_indicators,202606,9.0,all 9 reported values identical to 202506: likely copied/duplicated entry (value column = number of identical indicators)
+Pujehun,all_core_indicators,202607,9.0,all 9 reported values identical to 202507: likely copied/duplicated entry (value column = number of identical indicators)
+Pujehun,all_core_indicators,202608,9.0,all 9 reported values identical to 202508: likely copied/duplicated entry (value column = number of identical indicators)
+Pujehun,all_core_indicators,202609,9.0,all 9 reported values identical to 202509: likely copied/duplicated entry (value column = number of identical indicators)
+Pujehun,all_core_indicators,202610,3.0,all 3 reported values identical to 202511: likely copied/duplicated entry (value column = number of identical indicators)
+Pujehun,all_core_indicators,202611,4.0,all 4 reported values identical to 202510: likely copied/duplicated entry (value column = number of identical indicators)
+Pujehun,all_core_indicators,202612,3.0,all 3 reported values identical to 202512: likely copied/duplicated entry (value column = number of identical indicators)
+Tonkolili,all_core_indicators,202601,9.0,all 9 reported values identical to 202501: likely copied/duplicated entry (value column = number of identical indicators)
+Tonkolili,all_core_indicators,202602,9.0,all 9 reported values identical to 202502: likely copied/duplicated entry (value column = number of identical indicators)
+Tonkolili,all_core_indicators,202603,9.0,all 9 reported values identical to 202504: likely copied/duplicated entry (value column = number of identical indicators)
+Tonkolili,all_core_indicators,202604,9.0,all 9 reported values identical to 202503: likely copied/duplicated entry (value column = number of identical indicators)
+Tonkolili,all_core_indicators,202605,9.0,all 9 reported values identical to 202505: likely copied/duplicated entry (value column = number of identical indicators)
+Tonkolili,all_core_indicators,202606,8.0,all 8 reported values identical to 202506: likely copied/duplicated entry (value column = number of identical indicators)
+Tonkolili,all_core_indicators,202607,9.0,all 9 reported values identical to 202507: likely copied/duplicated entry (value column = number of identical indicators)
+Tonkolili,all_core_indicators,202608,9.0,all 9 reported values identical to 202508: likely copied/duplicated entry (value column = number of identical indicators)
+Tonkolili,all_core_indicators,202609,9.0,all 9 reported values identical to 202509: likely copied/duplicated entry (value column = number of identical indicators)
+Western Area,all_core_indicators,202601,9.0,all 9 reported values identical to 202501: likely copied/duplicated entry (value column = number of identical indicators)
+Western Area,all_core_indicators,202602,9.0,all 9 reported values identical to 202502: likely copied/duplicated entry (value column = number of identical indicators)
+Western Area,all_core_indicators,202603,9.0,all 9 reported values identical to 202504: likely copied/duplicated entry (value column = number of identical indicators)
+Western Area,all_core_indicators,202604,9.0,all 9 reported values identical to 202503: likely copied/duplicated entry (value column = number of identical indicators)
+Western Area,all_core_indicators,202605,9.0,all 9 reported values identical to 202505: likely copied/duplicated entry (value column = number of identical indicators)
+Western Area,all_core_indicators,202606,9.0,all 9 reported values identical to 202506: likely copied/duplicated entry (value column = number of identical indicators)
+Western Area,all_core_indicators,202607,9.0,all 9 reported values identical to 202507: likely copied/duplicated entry (value column = number of identical indicators)
+Western Area,all_core_indicators,202608,9.0,all 9 reported values identical to 202508: likely copied/duplicated entry (value column = number of identical indicators)
+Western Area,all_core_indicators,202609,9.0,all 9 reported values identical to 202509: likely copied/duplicated entry (value column = number of identical indicators)

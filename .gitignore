@@ -1,0 +1,14 @@
+# dataset is not to be committed (assignment rule) - see data/README.md
+data/data_values.csv
+data/org_units.csv
+data/dataElements.csv
+data/population.csv
+data/*.csv
+!data/indicators.csv
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+node_modules/
+.streamlit/secrets.toml
+.DS_Store

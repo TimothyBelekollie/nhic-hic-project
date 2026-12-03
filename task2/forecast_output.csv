@@ -1,0 +1,4 @@
+period,month,forecast,lower_80,upper_80,lower_95,upper_95,model,indicator
+202701,Jan 2027,73784.0,56808.0,95833.0,48825.0,111502.0,"log-linear trend + Fourier(K=2) seasonality, OLS","Malaria new cases (national, cleaned + imputed)"
+202702,Feb 2027,58451.0,44476.0,76818.0,37966.0,89990.0,"log-linear trend + Fourier(K=2) seasonality, OLS","Malaria new cases (national, cleaned + imputed)"
+202703,Mar 2027,64622.0,48998.0,85226.0,41741.0,100044.0,"log-linear trend + Fourier(K=2) seasonality, OLS","Malaria new cases (national, cleaned + imputed)"

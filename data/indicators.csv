@@ -1,0 +1,19 @@
+indicator,indicator_name,dhis2_uid,source,programme_area,unit,expected_min,expected_max,consistency_rule
+anc1,ANC 1st visit,fbfJHSPpUQD,DHIS2 data element (Totals only),Maternal health,count / month,0,,
+anc4,ANC 4th or more visits,hfdmMSPBgLG,DHIS2 data element (Totals only),Maternal health,count / month,0,,should not exceed ANC 1st visit in the same month by a wide margin
+live_births,Live births,gQNFkFkObU8,DHIS2 data element (Totals only),Maternal health,count / month,0,,
+bcg,BCG doses given,s46m5MS0hxu,DHIS2 data element (Totals only),Immunisation,count / month,0,,
+penta1,Penta1 doses given,fClA2Erf6IO,DHIS2 data element (Totals only),Immunisation,count / month,0,,
+penta3,Penta3 doses given,n6aMJNLdvep,DHIS2 data element (Totals only),Immunisation,count / month,0,,should not exceed Penta1 (drop-out cannot be strongly negative)
+measles,Measles doses given,YtbsuPPo010,DHIS2 data element (Totals only),Immunisation,count / month,0,,
+malaria_deaths_u5,Malaria (Deaths < 5 yrs),r6nrJANOqMw,DHIS2 data element (Totals only),Malaria,count / month,0,,should be far below new malaria cases
+malaria_referrals,Malaria referrals,hnwWyM4gDSg,DHIS2 data element (Totals only),Malaria,count / month,0,,
+mal_phu_act_lt24,Malaria treated at PHU with ACT < 24 hrs new,AFM5H0wNq3t,DHIS2 data element (Totals only),Malaria,count / month,0,,
+mal_phu_act_gt24,Malaria treated at PHU with ACT > 24 hrs new,d92E7cpMvdl,DHIS2 data element (Totals only),Malaria,count / month,0,,
+mal_phu_noact_lt24,Malaria treated at PHU without ACT < 24 hrs new,nmh0BSu3vaV,DHIS2 data element (Totals only),Malaria,count / month,0,,
+mal_phu_noact_gt24,Malaria treated at PHU without ACT > 24 hrs new,EGUJY3jQdJ6,DHIS2 data element (Totals only),Malaria,count / month,0,,
+mal_comm_act_lt24,Malaria treated in community with ACT <24 hrs new,x8gsvCKjGdZ,DHIS2 data element (Totals only),Malaria,count / month,0,,
+mal_comm_act_gt24,Malaria treated in community with ACT >24 hrs new,kcbTUfABUck,DHIS2 data element (Totals only),Malaria,count / month,0,,
+malaria_new_cases,Malaria new cases (all treatment types),,derived: sum of the six 'Malaria treated ... new' elements,Malaria,count / month,0,,treated cases only; follow-up visits excluded to avoid double counting
+anc4_anc1_pct,ANC4 as % of ANC1,,derived: anc4 / anc1 x 100,Maternal health,percent,0,100.0,values > 100 are implausible
+penta_dropout_pct,Penta1 to Penta3 drop-out (%),,derived: (penta1 - penta3) / penta1 x 100,Immunisation,percent,-10,100.0,below -10% means more third doses than first doses: implausible

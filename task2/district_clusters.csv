@@ -1,0 +1,14 @@
+district,cluster,cluster_name,malaria_cases_per_month,malaria_per_100_anc1,anc4_as_pct_anc1,penta_dropout_pct,completeness_pct,dq_flags_per_100_values
+Kailahun,0,"High caseload, strong reporting and service continuity",7617.7,603.6,48.5,16.0,93.5,4.0
+Kenema,0,"High caseload, strong reporting and service continuity",14208.8,700.3,54.5,3.1,94.4,2.5
+Moyamba,0,"High caseload, strong reporting and service continuity",6600.2,489.8,63.8,23.0,94.4,1.5
+Western Area,0,"High caseload, strong reporting and service continuity",20151.6,482.5,43.3,4.4,94.4,2.5
+Bombali,1,"Mid burden, weak continuity of care",8626.2,558.3,35.0,28.2,86.1,2.7
+Kambia,1,"Mid burden, weak continuity of care",5955.3,499.1,31.5,33.6,89.8,1.0
+Port Loko,1,"Mid burden, weak continuity of care",11941.3,552.5,26.1,22.0,88.0,2.6
+Tonkolili,1,"Mid burden, weak continuity of care",10360.9,552.5,18.8,24.6,93.5,3.0
+Bonthe,2,"Low reported burden, weakest reporting",2764.2,412.4,40.1,23.5,80.6,0.0
+Koinadugu,2,"Low reported burden, weakest reporting",3396.0,373.8,41.9,26.3,80.6,0.0
+Kono,2,"Low reported burden, weakest reporting",3878.3,377.2,30.1,21.4,79.6,5.8
+Bo,3,"High burden, data needs verification",19020.7,679.7,39.3,19.6,94.4,9.3
+Pujehun,3,"High burden, data needs verification",7616.4,644.2,36.6,8.1,84.3,16.5
