@@ -3,12 +3,12 @@
 **Candidate:** Tim Belekollie · **Submitted:** 3 December 2026
 **Data:** DHIS2 demo instance (Sierra Leone HMIS), `https://play.im.dhis2.org/dev`, extracted 2 December 2026
 
-| Task                  | Deliverables                                                                                                                                                                            |
-| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. EDA & data quality | [`task1/task1_eda.ipynb`](task1/task1_eda.ipynb), [`task1/anomaly_flags.csv`](task1/anomaly_flags.csv)                                                                                |
-| 2. Modelling          | [`task2/task2_modelling.ipynb`](task2/task2_modelling.ipynb), [`task2/forecast_output.csv`](task2/forecast_output.csv), [`task2/district_clusters.csv`](task2/district_clusters.csv) |
-| 3. Ministry briefing  | [`task3/ministry_briefing.docx`](task3/ministry_briefing.docx)                                                                                                                         |
-| Bonus: dashboard      | [`app/streamlit_app.py`](app/streamlit_app.py), an interactive Streamlit dashboard with a DHIS2 sign-in screen that pulls data **live** from the DHIS2 Web API                   |
+| Task                  | Deliverables                                                                                                                                                                                                                                             |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. EDA & data quality | [`task1/task1_eda.ipynb`](task1/task1_eda.ipynb), [`task1/anomaly_flags.csv`](task1/anomaly_flags.csv)                                                                                                                                                 |
+| 2. Modelling          | [`task2/task2_modelling.ipynb`](task2/task2_modelling.ipynb), [`task2/forecast_output.csv`](task2/forecast_output.csv), [`task2/district_clusters.csv`](task2/district_clusters.csv)                                                                  |
+| 3. Ministry briefing  | [`task3/ministry_briefing.docx`](task3/ministry_briefing.docx)                                                                                                                                                                                          |
+| Bonus: dashboard      | [`app/streamlit_app.py`](app/streamlit_app.py), an interactive Streamlit dashboard with a DHIS2 sign-in screen that pulls data **live** from the DHIS2 Web API.<br />View Here: [tim-nhic-hic.streamlit.app](https://tim-nhic-hic.streamlit.app/) |
 
 ## Key findings
 
